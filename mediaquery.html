@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Media_Query</title>
+<style>
+   *{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+   }
+   .A{
+    background-color:white;
+    width: 25%;
+    height: 300px;
+    float: left;
+   }
+    .B{
+    background-color: white;
+    width: 25%;
+    height: 300px;
+    float: left;
+   }
+   .C{
+    background-color:white;
+    width: 25%;
+    height: 300px;
+    float: left;
+   }
+   .D{
+    background-color: white;
+    width: 25%;
+    height: 300px;
+    float: left;
+   }
+    @media screen and (max-width:1200px) {
+        body{
+            background-color:white;
+        }
+        .A,.B,.C,.D{
+            width: 25%;
+        }
+        
+    }
+    @media screen and (max-width:800px) {
+        body{
+            background-color:white;
+        }
+         .A,.B,.C,.D{
+            width: 50%;
+        }
+        
+    }
+    @media screen and (max-width:500px) {
+        body{
+            background-color:white;
+        }
+         .A,.B,.C,.D{
+            width: 100%;
+        }
+        
+    }
+    
+    
+
+</style>
+</head>     
+<body>
+
+    <div class="A">
+        <h1>Oil & Gas Development Company Limited (OGDCL)</h1>
+        <p>One of the largest companies in Pakistan by market capitalization. 
+MarketCap Watch
++1
+
+Core business: exploration, production of oil & gas.
+
+Strong revenue base, being a key player in the energy sector.</p>
+    </div>
+    <div class="B">
+        <h1>Habib Bank Limited (HBL)</h1>
+        <p>Major bank in Pakistan; strong presence in both retail and corporate banking. 
+Microdeft
++1
+
+Has been growing in digital banking services. 
+AliDrop
+
+Good reputation and trust; often among top financial institutions in local rankings.</p>
+    </div>
+    <div class="C">
+        <h1>Engro Corporation</h1>
+        <p>Diversified conglomerate: involved in fertilizers, energy, foods, and other sectors. 
+AliDrop
+
+Has a wide impact across multiple sectors, so less vulnerable to downturn in a single industry.</p>
+    </div>
+    <div class="D">
+        <h1>Lucky Cement Limited</h1>
+        <p>Leading cement producer in Pakistan; large production capacity. 
+Wikipedia
++1
+
+Part of a larger conglomerate with interests in power, motors, etc. 
+Wikipedia
+
+Strong financials and recognized brand in construction sector.</p>
+    </div>
+</body>
+</html>
